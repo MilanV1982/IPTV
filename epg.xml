@@ -15,7 +15,7 @@
     <icon src="https://mediasb2c.mts.rs/medias/RTV2-300x169-iris.png?context=bWFzdGVyfGNoYW5uZWxzfDExNTQzfGltYWdlL3BuZ3xhR0kxTDJnNVl5ODJPVFkzTXpjMU16YzNNakEyTWk5U1ZGWXlYek13TUhneE5qa2dhWEpwY3k1d2JtY3w3ODIwN2IwMDcwNzUwNGZhYmMxNjI5ZWUxNmExZmZhNDJkMGQ5MTEyMDdlMzM1OGQ3YWYzNjdjZmZhMzg1ZDUx" />
     <url>http://www.epg.sbb.rs</url>
   </channel>
-  <channel id="local.n1srbija"><display-name>N1.rs</display-name><icon src="https://raw.githubusercontent.com/MilanV1982/IPTV/main/logos/n1.png" /></channel>
+  <channel id="local.n1srbija"><display-name>N1.rs</display-name><icon src="https://raw.githubusercontent.com/MilanV1982/IPTV/main/logos/n1_srbija_verified.png" /></channel>
 <channel id="CourtTV.us@SD">
     <display-name>Court TV</display-name>
     <icon src="https://i.imgur.com/jOKA735.png" /></channel>
@@ -80,20 +80,7 @@
     <display-name lang="en">Love Pets</display-name>
     <url>http://www.fetchtv.com.au</url>
   <icon src="https://lovepetstv.com/wp-content/uploads/2022/12/LovePets_Logo_SecondaryColor.png" /></channel>
-  <channel id="BBCEarth.uk@US"><display-name>BBC Earth US (1080p)</display-name><icon src="https://epg.serbianforum.org/logo_znaci_2/BBC%20Earth.png" /></channel><channel id="AdventureEarth.de@SD"><display-name>Adventure Earth (1080p)</display-name><icon src="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/adventureearth_white.png" /></channel><channel id="AmericanHeroesChannel.us@SD"><display-name>American Heroes Channel (720p)</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/American_Heroes_Channel_logo.svg/960px-American_Heroes_Channel_logo.svg.png" /></channel><channel id="AutenticHistory.de@SD"><display-name>Autentic History (1080p)</display-name><icon src="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentichistory_white.png" /></channel><channel id="CuriosityNOW.de@EN"><display-name>Curiosity NOW EN (1080p)</display-name><icon src="https://i.imgur.com/gJ9eMaG.png" /></channel><channel id="DocuBox.nl@SD"><display-name>DocuBox</display-name><icon src="https://i.imgur.com/pX4U9OG.png" /></channel><channel id="DocumentaryPlus.us@US"><display-name>Documentary+ (1080p)</display-name><icon src="https://i.imgur.com/x57klfS.png" /></channel><channel id="Getfactual.us@UK"><display-name>Get.factual (720p)</display-name><icon src="https://i.imgur.com/4oVcjLd.png" /></channel><channel id="HistoryAsia.us@SD"><display-name>History Asia (720p)</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" /></channel><channel id="HistoryHit.uk@SD"><display-name>History Hit (1080p)</display-name><icon src="https://i.imgur.com/ulHoqlP.png" /></channel><channel id="INWILD.nl@SD"><display-name>INWILD (1080p)</display-name><icon src="https://cdn.uc.assets.prezly.com/92770c71-9d6f-400f-8311-38e9cfec52c2/InWild_landscape-green.png" /></channel><channel id="LoveThePlanet.es@EN"><display-name>Love The Planet (1080p)</display-name><icon src="https://i.imgur.com/RBcD49X.png" /></channel><channel id="M3UWorld4K.bd@HD"><display-name>M3U World 4K (1080p)</display-name><icon src="https://i.imgur.com/9V6lrgV.png" /></channel><channel id="NatureTime.ca@AU"><display-name>NatureTime AU (1080p)</display-name><icon src="https://i.imgur.com/72JmyjM.png" /></channel><channel id="WaterBear.ch@SD"><display-name>WaterBear (1080p)</display-name><icon src="https://framerusercontent.com/images/41VQQ7F0fYlp1MX1N4Ixog5QnPI.png" /></channel><channel id="WildEarth.za@SD"><display-name>WildEarth (1080p)</display-name><icon src="https://i.imgur.com/Vhv5gjN.png" /></channel><channel id="local.tdiradio"><display-name>TDI Radio</display-name><icon src="https://raw.githubusercontent.com/MilanV1982/IPTV/main/logos/tdiradio.png" /></channel><channel id="local.radioasfm"><display-name>Radio AS FM</display-name><icon src="https://raw.githubusercontent.com/MilanV1982/IPTV/main/logos/radioasfm.png" /></channel><channel id="local.playradio"><display-name>Play Radio</display-name><icon src="https://raw.githubusercontent.com/MilanV1982/IPTV/main/logos/playradio.png" /></channel><channel id="local.radios2"><display-name>Radio S2</display-name><icon src="https://raw.githubusercontent.com/MilanV1982/IPTV/main/logos/radios2.png" /></channel><channel id="local.radiokarolina"><display-name>Radio Karolina</display-name><icon src="https://raw.githubusercontent.com/MilanV1982/IPTV/main/logos/radiokarolina.png" /></channel><programme start="20261202123300 +0000" stop="20261202130000 +0000" channel="local.rtv1">
-    <title lang="sl">Vojvodina zove</title>
-    <desc lang="sl">Tvrđave, koju su pravljene i u XII veku, jedini breg koji već 650 hiljada godina raste, slikari čija dela imaju neprocenjivu vrednost, naučnici i patenti koji su promenili svet, Srpska Atina i Srpska Sparta, kilometarska Aleja sibirskog bresta, najduža kanalska mreža na svetu, samo su neki od tragova prošlosti vojvođanske istorije, preko kojih smo došli do sadašnjosti. Vojvodina svake godine dočekuje na stotine hiljada turista, a svakodnevica joj je protkana mnogim neobičnim sudbinama stanovnika. U njoj žive pripadnici 20-tak nacija i u njoj se sudaraju i prožimaju mnoge kulture. Od grada do grada, mesta do mesta, sela do sela, autor Vladimir Bajić i ekipa RTV-a vodiće vas u ovoj emisiji Dokumentarno-obrazovnog programa Vojvodina zove.</desc>
-    <category lang="sl">Istorija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2024/07/19/c4eb4f34-2225-4d33-85f1-fd85540f8ac9_stb_xl.jpg" />
-  </programme>
-  <programme start="20261202130000 +0000" stop="20261202130500 +0000" channel="local.rtv1">
-    <title lang="sl">Vesti</title>
-    <desc lang="sl">Informativni program RTV Vojvodine. Aktuelne teme iz oblasti politike, društva i ekonomije, uz korisne servisne informacije koje se odnose na ovo područje. Pratite najnovije vesti na kanalu Radio-televizije Vojvodina.</desc>
-    <date>2024</date>
-    <category lang="sl">Lokalni</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/70290ef1-4983-481b-8f03-5c2b89e6bd7b_stb_xl.jpg" />
-  </programme>
-  <programme start="20261202130500 +0000" stop="20261202134300 +0000" channel="local.rtv1">
+  <channel id="BBCEarth.uk@US"><display-name>BBC Earth US (1080p)</display-name><icon src="https://epg.serbianforum.org/logo_znaci_2/BBC%20Earth.png" /></channel><channel id="AdventureEarth.de@SD"><display-name>Adventure Earth (1080p)</display-name><icon src="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/adventureearth_white.png" /></channel><channel id="AmericanHeroesChannel.us@SD"><display-name>American Heroes Channel (720p)</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/American_Heroes_Channel_logo.svg/960px-American_Heroes_Channel_logo.svg.png" /></channel><channel id="AutenticHistory.de@SD"><display-name>Autentic History (1080p)</display-name><icon src="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentichistory_white.png" /></channel><channel id="CuriosityNOW.de@EN"><display-name>Curiosity NOW EN (1080p)</display-name><icon src="https://i.imgur.com/gJ9eMaG.png" /></channel><channel id="DocuBox.nl@SD"><display-name>DocuBox</display-name><icon src="https://i.imgur.com/pX4U9OG.png" /></channel><channel id="DocumentaryPlus.us@US"><display-name>Documentary+ (1080p)</display-name><icon src="https://i.imgur.com/x57klfS.png" /></channel><channel id="Getfactual.us@UK"><display-name>Get.factual (720p)</display-name><icon src="https://i.imgur.com/4oVcjLd.png" /></channel><channel id="HistoryAsia.us@SD"><display-name>History Asia (720p)</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" /></channel><channel id="HistoryHit.uk@SD"><display-name>History Hit (1080p)</display-name><icon src="https://i.imgur.com/ulHoqlP.png" /></channel><channel id="INWILD.nl@SD"><display-name>INWILD (1080p)</display-name><icon src="https://cdn.uc.assets.prezly.com/92770c71-9d6f-400f-8311-38e9cfec52c2/InWild_landscape-green.png" /></channel><channel id="LoveThePlanet.es@EN"><display-name>Love The Planet (1080p)</display-name><icon src="https://i.imgur.com/RBcD49X.png" /></channel><channel id="M3UWorld4K.bd@HD"><display-name>M3U World 4K (1080p)</display-name><icon src="https://i.imgur.com/9V6lrgV.png" /></channel><channel id="NatureTime.ca@AU"><display-name>NatureTime AU (1080p)</display-name><icon src="https://i.imgur.com/72JmyjM.png" /></channel><channel id="WaterBear.ch@SD"><display-name>WaterBear (1080p)</display-name><icon src="https://framerusercontent.com/images/41VQQ7F0fYlp1MX1N4Ixog5QnPI.png" /></channel><channel id="WildEarth.za@SD"><display-name>WildEarth (1080p)</display-name><icon src="https://i.imgur.com/Vhv5gjN.png" /></channel><channel id="local.tdiradio"><display-name>TDI Radio</display-name><icon src="https://raw.githubusercontent.com/MilanV1982/IPTV/main/logos/tdiradio.png" /></channel><channel id="local.radioasfm"><display-name>Radio AS FM</display-name><icon src="https://raw.githubusercontent.com/MilanV1982/IPTV/main/logos/radioasfm.png" /></channel><channel id="local.playradio"><display-name>Play Radio</display-name><icon src="https://raw.githubusercontent.com/MilanV1982/IPTV/main/logos/playradio.png" /></channel><channel id="local.radios2"><display-name>Radio S2</display-name><icon src="https://raw.githubusercontent.com/MilanV1982/IPTV/main/logos/radios2.png" /></channel><channel id="local.radiokarolina"><display-name>Radio Karolina</display-name><icon src="https://raw.githubusercontent.com/MilanV1982/IPTV/main/logos/radiokarolina.png" /></channel><programme start="20261202130500 +0000" stop="20261202134300 +0000" channel="local.rtv1">
     <title lang="sl">Lud, zbunjen, normalan</title>
     <desc lang="sl">Radnja urnebesne komedije prati Izeta, Faruka i Damira, tri generacije sarajevske porodice Fazlinović. Oni žive u istom stanu, a svaki od njih ima specifične generacijske probleme. Izet je udovac, pripadnik "stare garde", građevinski inženjer u penziji. Faruk je Izetov sin jedinac, zakoračio je u petu deceniju života i neoženjen je, vlasnik je privatnog studija... Damir je Farukov sin jedinac, jedan je od najboljih studenata medicine. Svaka epizoda je sudar generacija, ega i zdravog razuma, gde se velike životne lekcije uče na najgori mogući način..</desc>
     <category lang="sl">Sitkom</category>
@@ -1440,19 +1427,7 @@
 <programme start="20261204010000 +0000" stop="20261204013000 +0000" channel="local.n1srbija"><title>Dnevnik 19</title><desc>Gledajte Dnevnik u 19 sa Majom Žeželj, našu centralnu informativnu emisiju sa aktuelnim vestima iz zemlje, regiona i sveta. Budite prvi, najbolje informisani, uz dnevnik N1.</desc></programme>
 <programme start="20261204013000 +0000" stop="20261204021500 +0000" channel="local.n1srbija"><title>Dnevnik</title><desc>Gledajte Dnevnik u 19, našu centralnu informativnu emisiju sa aktuelnim vestima iz zemlje, regiona i sveta. Budite prvi, najbolje informisani, uz dnevnik N1.</desc></programme>
 <programme start="20261204021500 +0000" stop="20261204030500 +0000" channel="local.n1srbija"><title>Pregled dana</title><desc>Pregled dana, dinamična emisija koja će vam donositi ključne vesti dana s analizama i kontekstom potrebnim za razumevanjem događaja kojima svedočimo.</desc></programme>
-<programme channel="CourtTV.us@SD" start="20261202120000 +0000" stop="20261202130000 +0000">
-    <title>Accomplice to Murder, With Vinnie Politan</title>
-    <live />
-    <episode-num system="original-air-date">20261202120000 +0000</episode-num>
-    <desc>Sixty-four-year-old Thurman Martin ruled his family with an iron fist, brutally beating anyone who dared stand up to his emotional and physical abuse; then one day he vanished, his family telling police he'd left with just a few changes of clothing.</desc>
-    <icon src="https://images.pluto.tv/series/6445f7d364898f001a8019fc/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">6445f7d364898f001a8019fc</series-id>
-    <sub-title>GA v. Crowder &amp; Stanton - The Tomato Patch Murder</sub-title>
-    <category>Series</category>
-    <category>News &amp; Information</category>
-  </programme>
-  <programme channel="CourtTV.us@SD" start="20261202130000 +0000" stop="20261202140000 +0000">
+<programme channel="CourtTV.us@SD" start="20261202130000 +0000" stop="20261202140000 +0000">
     <title>VPI: Vinnie Politan Investigates</title>
     <live />
     <episode-num system="original-air-date">20261202130000 +0000</episode-num>
@@ -2488,19 +2463,6 @@
     <category>Documentary</category>
     <category>Series</category>
   </programme>
-  <programme channel="ForensicFiles.us@SD" start="20261202124200 +0000" stop="20261202130800 +0000">
-    <title>Forensic Files</title>
-    <episode-num system="onscreen">S14E06</episode-num>
-    <episode-num system="pluto">62d6f566bcc69800132c35cb</episode-num>
-    <episode-num system="original-air-date">19700101000000 +0000</episode-num>
-    <desc>In 2007, the Florida mobile home of Effie and Michael Ratley catches fire. Michael heroically rescues his wife and infant son. A month later, his wife is found beaten to death in a bedroom of his parents' home.</desc>
-    <icon src="https://images.pluto.tv/series/62d6f42d75b9dc0013cb88b7/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">62d6f42d75b9dc0013cb88b7</series-id>
-    <sub-title>Home of the Brave</sub-title>
-    <category>Documentary</category>
-    <category>Series</category>
-  </programme>
   <programme channel="ForensicFiles.us@SD" start="20261202130800 +0000" stop="20261202133400 +0000">
     <title>Forensic Files</title>
     <episode-num system="onscreen">S13E19</episode-num>
@@ -2944,19 +2906,6 @@
     <category>Documentary</category>
     <category>Series</category>
   </programme>
-  <programme channel="ForensicFiles.us@SD" start="20261202124200 +0000" stop="20261202130800 +0000">
-    <title>Forensic Files</title>
-    <episode-num system="onscreen">S14E06</episode-num>
-    <episode-num system="pluto">62d6f566bcc69800132c35cb</episode-num>
-    <episode-num system="original-air-date">19700101000000 +0000</episode-num>
-    <desc>In 2007, the Florida mobile home of Effie and Michael Ratley catches fire. Michael heroically rescues his wife and infant son. A month later, his wife is found beaten to death in a bedroom of his parents' home.</desc>
-    <icon src="https://images.pluto.tv/series/62d6f42d75b9dc0013cb88b7/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">62d6f42d75b9dc0013cb88b7</series-id>
-    <sub-title>Home of the Brave</sub-title>
-    <category>Documentary</category>
-    <category>Series</category>
-  </programme>
   <programme channel="ForensicFiles.us@SD" start="20261202130800 +0000" stop="20261202133400 +0000">
     <title>Forensic Files</title>
     <episode-num system="onscreen">S13E19</episode-num>
@@ -3397,17 +3346,6 @@
     <date>00010101</date>
     <series-id system="pluto">62d6f42d75b9dc0013cb88b7</series-id>
     <sub-title>Similar Circumstances</sub-title>
-    <category>Documentary</category>
-    <category>Series</category>
-  </programme>
-  <programme channel="NatureTime.ca@SD" start="20261202123000 +0000" stop="20261202130000 +0000">
-    <title>Naturaleza y vida salvaje</title>
-    <live />
-    <episode-num system="original-air-date">20261202123000 +0000</episode-num>
-    <desc>NatureTime acerca al público la belleza y las maravillas de la naturaleza, compartiendo historias poderosas de nuestro mundo natural.</desc>
-    <icon src="https://images.pluto.tv/series/63369ebfc5cf51000711e33b/tile_1784261402438.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">63369ebfc5cf51000711e33b</series-id>
     <category>Documentary</category>
     <category>Series</category>
   </programme>
@@ -4155,19 +4093,6 @@
     <category>Documentary</category>
     <category>Movie</category>
     <category>Paranormal</category>
-  </programme>
-  <programme channel="PlutoTVAmericanTrueCrime.de@GB" start="20261202124120 +0000" stop="20261202130720 +0000">
-    <title>72 Hours: Fat Bandit</title>
-    <episode-num system="onscreen">S03E04</episode-num>
-    <episode-num system="pluto">5c128e215bd20aa426d493a3</episode-num>
-    <episode-num system="original-air-date">20091231000000 +0000</episode-num>
-    <desc>A string of bank robberies in Winnipeg confound local police. Most bank-robbers are addicts, usually quite thin. This new man doesn't fit the profile: this bandit is fat.</desc>
-    <icon src="https://images.pluto.tv/series/5c1289cdf5be1b994b46bd05/tile_1790723532350.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20091231</date>
-    <series-id system="pluto">5c1289cdf5be1b994b46bd05</series-id>
-    <sub-title>Fat Bandit</sub-title>
-    <category>Series</category>
-    <category>Drama</category>
   </programme>
   <programme channel="PlutoTVAmericanTrueCrime.de@GB" start="20261202130720 +0000" stop="20261202133320 +0000">
     <title>72 Hours: Kidnapped</title>
@@ -5324,20 +5249,6 @@
     <category>Documentary</category>
     <category>Series</category>
   </programme>
-  <programme channel="PlutoTVParanormal.us@US" start="20261202123000 +0000" stop="20261202130000 +0000">
-    <title>Unsealed Alien Files</title>
-    <episode-num system="onscreen">S04E04</episode-num>
-    <episode-num system="pluto">6065575ef3fd5d001b807bc6</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Since the early 1960s, we've experimented with how to travel off planet Earth.</desc>
-    <icon src="https://images.pluto.tv/series/60655751f3fd5d001b807a34/tile_1778873409591.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">60655751f3fd5d001b807a34</series-id>
-    <sub-title>The Space Force</sub-title>
-    <category>Reality</category>
-    <category>Series</category>
-    <category>Science fiction</category>
-  </programme>
   <programme channel="PlutoTVParanormal.us@US" start="20261202130000 +0000" stop="20261202133000 +0000">
     <title>Unsealed Alien Files</title>
     <episode-num system="onscreen">S04E13</episode-num>
@@ -5875,20 +5786,6 @@
     <category>Reality</category>
     <category>Series</category>
   </programme>
-  <programme channel="PlutoTVScience.us@US" start="20261202123000 +0000" stop="20261202130000 +0000">
-    <title>Xploration Earth 2050</title>
-    <episode-num system="onscreen">S01E110</episode-num>
-    <episode-num system="pluto">5dcc535c2538a950ca19bfa1</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Flying cars are coming, but when?</desc>
-    <icon src="https://images.pluto.tv/series/5d4e02aa43f229ab2ee6d054/tile_1777317121232.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">5d4e02aa43f229ab2ee6d054</series-id>
-    <sub-title>Future of Transportation</sub-title>
-    <category>Science</category>
-    <category>Series</category>
-    <category>Educational</category>
-  </programme>
   <programme channel="PlutoTVScience.us@US" start="20261202130000 +0000" stop="20261202133000 +0000">
     <title>Xploration Earth 2050</title>
     <episode-num system="onscreen">S01E111</episode-num>
@@ -6122,19 +6019,6 @@
     <date>20170101</date>
     <series-id system="pluto">5898fa9d0e4d94b26695ccb1</series-id>
     <sub-title>Juno, Cassini and Beyond</sub-title>
-    <category>Documentary</category>
-    <category>Series</category>
-  </programme>
-  <programme channel="PlutoTVSpace.de@GB" start="20261202115900 +0000" stop="20261202130100 +0000">
-    <title>Hunting the Edge of Space: The Ever Expanding Universe</title>
-    <episode-num system="onscreen">S01E02</episode-num>
-    <episode-num system="pluto">62cfc38abcc69800132a8acc</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>The Ever-Expanding Universe investigates a battery of high-tech telescopes that are joining the Hubble Space Telescope on its quest to unlock the secrets of our universe, a cosmos almost incomprehensible in its size, age and violence.</desc>
-    <icon src="https://images.pluto.tv/series/62cfc388bcc69800132a8ac1/tile_1790724613665.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">62cfc388bcc69800132a8ac1</series-id>
-    <sub-title>The Ever Expanding Universe</sub-title>
     <category>Documentary</category>
     <category>Series</category>
   </programme>
@@ -6563,20 +6447,6 @@ the sun's glare often only visible at sunrise or sunset.</desc>
     <sub-title>Gravity</sub-title>
     <category>Documentary</category>
     <category>Series</category>
-  </programme>
-  <programme channel="PlutoTVToughJobs.de@GB" start="20261202120855 +0000" stop="20261202130055 +0000">
-    <title>Timber Kings: Great Expectations</title>
-    <episode-num system="onscreen">S02E21</episode-num>
-    <episode-num system="pluto">63f8853df9b2f60014e1c7c1</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>In upstate New York, Beat builds three grandiose gazebos for two brothers with neighbouring properties. Back home, Bryan Jr. asks his son Little Man to take charge of his first build ever.</desc>
-    <icon src="https://images.pluto.tv/series/63f88534f9b2f60014e1c0dd/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">63f88534f9b2f60014e1c0dd</series-id>
-    <sub-title>Great Expectations</sub-title>
-    <category>Reality</category>
-    <category>Series</category>
-    <category>Family Viewing</category>
   </programme>
   <programme channel="PlutoTVToughJobs.de@GB" start="20261202130055 +0000" stop="20261202135255 +0000">
     <title>Timber Kings: Truck Overboard</title>
@@ -8828,15 +8698,6 @@ the sun's glare often only visible at sunrise or sunset.</desc>
       <value>U</value>
     </rating>
   </programme>
-  <programme channel="AnimalPlanet.us@East" start="20261202120000 +0000" stop="20261202130000 +0000">
-    <title lang="en">Animal Cops Phoenix</title>
-    <sub-title lang="en">Criminal Intent</sub-title>
-    <desc lang="en">Investigator Marisa McHugh works to save the life of a puppy that someone has tried to kill, and then turns her attention to finding out who did it.</desc>
-    <category lang="en">News &amp; Documentary</category>
-    <category lang="en">Nature</category>
-    <icon src="https://images.metadata.sky.com/pd-image/aca7788a-6efa-49c8-a37a-68fc5ed2b81d/16-9" />
-    <episode-num system="xmltv_ns">14.8.</episode-num>
-  </programme>
   <programme channel="AnimalPlanet.us@East" start="20261202130000 +0000" stop="20261202140000 +0000">
     <title lang="en">Crikey! It's the Irwins</title>
     <sub-title lang="en">Big Day for Baby Rhino</sub-title>
@@ -9380,16 +9241,6 @@ the sun's glare often only visible at sunrise or sunset.</desc>
     <category lang="en">Nature</category>
     <icon src="https://images.metadata.sky.com/pd-image/929bbd44-0c05-4e60-90ff-880ecd2f600a/16-9" />
     <episode-num system="xmltv_ns">0.1.</episode-num>
-  </programme>
-  <programme start="20261202120000 +0800" stop="20261202130000 +0800" channel="CGTNDocumentary.cn@SD">
-    <title lang="en">Special Edition - Lingering Melody on the Plateau 3</title>
-    <desc lang="en">Lingering Melody on the Plateau 3. Prestige Chinese documentary production, tackling serious subjects with the best editing, and all round production values with a unique Chinese perspective.</desc>
-    <date>2025</date>
-    <category lang="en">Documentary</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/96/52/16/49/25/59/42/29/05/2/9652164925594229052?resolution=360x245" />
-    <rating system="AU">
-      <value>G</value>
-    </rating>
   </programme>
   <programme start="20261202130000 +0800" stop="20261202133000 +0800" channel="CGTNDocumentary.cn@SD">
     <title lang="en">Journeys and Discoveries - D1 and Her Family Stories on the Yongcui River 1</title>
@@ -10913,17 +10764,6 @@ the sun's glare often only visible at sunrise or sunset.</desc>
     <date>2025</date>
     <category lang="en">Documentary</category>
     <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/64/71/39/07/24/20/38/79/01/10647139072420387901?resolution=360x245" />
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261202123300 +0000" stop="20261202130000 +0000" channel="LovePets.ca@US">
-    <title lang="en">ER Vets</title>
-    <sub-title lang="en">Mocha</sub-title>
-    <desc lang="en">Peek at pooch Tessa’s broken teeth with Dr. French, whose surgical solution has her happily chewing again. See Dr. Gray fix up an English bulldog’s cherry eye and cheer when Dr. Forbes saves Mocha, a poodle viciously attacked by another dog.</desc>
-    <category lang="en">Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/434848/image/334x188" />
-    <episode-num system="onscreen">S1 E4</episode-num>
     <rating system="AU">
       <value>PG</value>
     </rating>
