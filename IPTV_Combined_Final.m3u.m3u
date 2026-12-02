@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/MilanV1982/IPTV/main/epg.xml"
-#EXTINF:-1 group-title="TV" radio="false" tvg-name="N1 Srbija" tvg-id="local.n1srbija" tvg-logo="https://raw.githubusercontent.com/MilanV1982/IPTV/main/logos/n1.png",N1 Srbija
+#EXTINF:-1 group-title="TV" radio="false" tvg-name="N1 Srbija" tvg-id="local.n1srbija" tvg-logo="https://raw.githubusercontent.com/MilanV1982/IPTV/main/logos/n1_srbija_verified.png",N1 Srbija
 https://best-str.umn.cdn.united.cloud/stream?stream=sp1400&sp=n1info&channel=n1srp&u=n1info&p=n1Sh4redSecre7iNf0&player=m3u8
 #EXTINF:-1 group-title="TV" radio="false" tvg-id="local.radiokarolinatv",Radio Karolina TV
 https://peer2.tdiradio.com/static/streaming-playlists/hls/4207de1d-52e8-4591-ad9e-218069b864d1/0.m3u8
