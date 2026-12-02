@@ -8,11 +8,18 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: epg-update
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
@@ -20,6 +27,7 @@ jobs:
 
       - name: Generate EPG
         run: |
+          git pull --ff-only origin main
           pip install requests
           python update_epg.py
 
@@ -29,4 +37,5 @@ jobs:
           git config user.email "github-actions@github.com"
           git add -A
           git diff --cached --quiet || git commit -m "Update EPG"
-          git push
+          git pull --rebase origin main
+          git push origin main
