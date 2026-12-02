@@ -89,3 +89,15 @@ http://stream.playradio.rs:8001/play.aac
 https://stream.radios.rs:9002/;%2A.mp3
 #EXTINF:-1 group-title="Radio" radio="true" tvg-id="local.radiokarolina" tvg-logo="https://raw.githubusercontent.com/MilanV1982/IPTV/main/logos/radiokarolina.png",Radio Karolina
 https://streaming.karolina.rs/karolina.mp3
+#EXTINF:-1 group-title="Radio SA" radio="true" tvg-name="HOT 102.7 FM" tvg-id="local.hot1027fm",HOT 102.7 FM
+https://edge.iono.fm/xice/57_high.aac
+#EXTINF:-1 group-title="Radio SA" radio="true" tvg-name="HOT Rock" tvg-id="local.hotrock",HOT Rock
+https://edge.iono.fm/xice/303_high.aac
+#EXTINF:-1 group-title="Radio SA" radio="true" tvg-name="HOT Easy" tvg-id="local.hoteasy",HOT Easy
+https://edge.iono.fm/xice/304_high.aac
+#EXTINF:-1 group-title="Radio SA" radio="true" tvg-name="HOT Treffers" tvg-id="local.hottreffers",HOT Treffers
+https://edge.iono.fm/xice/305_high.aac
+#EXTINF:-1 group-title="Radio SA" radio="true" tvg-name="HOT Club" tvg-id="local.hotclub",HOT Club
+https://edge.iono.fm/xice/306_high.aac
+#EXTINF:-1 group-title="Radio SA" radio="true" tvg-name="HOT Gold" tvg-id="local.hotgold",HOT Gold
+https://edge.iono.fm/xice/402_high.aac
