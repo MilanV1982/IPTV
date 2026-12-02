@@ -84,7 +84,7 @@ http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
 #EXTINF:-1 group-title="TV" radio="false" tvg-name="National Geographic" tvg-id="NationalGeographic.us@East",National Geographic
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8
 #EXTINF:-1 group-title="TV" radio="false" tvg-name="Nat Geo Wild" tvg-id="NatGeoWild.us@East",Nat Geo Wild
-https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8
+https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8
 #EXTINF:-1 group-title="Radio" radio="true" tvg-id="local.tdiradio" tvg-logo="https://raw.githubusercontent.com/MilanV1982/IPTV/main/logos/tdiradio.png",TDI Radio
 http://streaming.tdiradio.com:8000/tdiradio
 #EXTINF:-1 group-title="Radio" radio="true" tvg-id="local.radioasfm" tvg-logo="https://raw.githubusercontent.com/MilanV1982/IPTV/main/logos/radioasfm.png",Radio AS FM
