@@ -42,5 +42,19 @@ def main():
     report='Covered: '+', '.join(sorted(covered))+'\nMissing: '+', '.join(sorted(set(targets)-covered))+'\n'
     (P/'epg-report.txt').write_text(report); print(report)
     if not programmes: raise SystemExit('No current programmes; existing EPG preserved')
+    # Preserve playlist icons, including channels without schedule data.
+    channels={ch.get('id'):ch for ch in root.findall('channel')}
+    for line in lines:
+        if not line.startswith('#EXTINF'): continue
+        ident=re.search(r'tvg-id="([^"]+)"',line)
+        logo=re.search(r'tvg-logo="([^"]+)"',line)
+        if not ident or not logo: continue
+        cid=ident[1]; ch=channels.get(cid)
+        if ch is None:
+            ch=E.SubElement(root,'channel',id=cid)
+            E.SubElement(ch,'display-name').text=line.split(',',1)[1]
+            channels[cid]=ch
+        for icon in ch.findall('icon'): ch.remove(icon)
+        E.SubElement(ch,'icon',src=logo[1])
     root.extend(programmes); E.ElementTree(root).write(P/'epg.xml',encoding='utf-8',xml_declaration=True)
 if __name__=='__main__': main()
