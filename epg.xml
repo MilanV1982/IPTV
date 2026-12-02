@@ -102,12 +102,6 @@
     <icon src="https://www.fetchtv.com.au/v2/epg/channels/2444/image" />
     <url>http://www.fetchtv.com.au</url>
   </channel>
-  <programme start="20261202114700 +0000" stop="20261202121200 +0000" channel="local.rtv1">
-    <title lang="sl">Pomeri se s mesta</title>
-    <desc lang="sl">Akteri ovog sitkoma su porodice Varga i Kerečki. Nakon venčanja Dunje i Tamaša, kao i Julije i Dušana, dve porodice više nisu samo u komšijskim, nego i u rodbinskim odnosima. Dva mlada para treba da donesu važne životne odluke i izbore se problemima koji muče mnoge mlade bračne parove. Roditelji su tu da im u svemu pomognu, a ponekad i odmognu. Rivalitet dva oca, Šandora i Jovana postaje eksplozivniji, pa njihove supruge, Nada i Katica često moraju da glume tampon zonu. Da bračni život nije lak otkrivaju i njihovi potomci kroz niz teških, ali i komičnih situacija... U pitanju je prvi dvojezični sitkom - junaci serije govore srpski i mađarski, a serija se titluje na oba jezika. Porodice Varga i Kerečki i njihove komšijske zgode i nezgode, prilika su da se cela porodica okupi ispred malog ekrana i uživa u 25 minuta kvalitetnog serijskog programa.</desc>
-    <category lang="sl">Komedija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/07/14/b6cc0727-41a9-4e69-a5b0-f2bac2f0cf35_stb_xl.jpg" />
-  </programme>
   <programme start="20261202121200 +0000" stop="20261202123300 +0000" channel="local.rtv1">
     <title lang="sl">Drugačiji razgovori o prirodi</title>
     <desc lang="sl">Planinarenje, divljina, boravak u prirodi i razne aktivnosti koje se odvijaju u prirodnom okruženju, tema su naših razgovora.</desc>
@@ -761,13 +755,6 @@
   </programme>
   <programme start="20261205130000 +0000" stop="20261205140000 +0000" channel="local.rtv1">
     <title lang="sl">No information</title>
-  </programme>
-  <programme start="20261202120000 +0000" stop="20261202121000 +0000" channel="local.rtv2">
-    <title lang="sl">Hírek</title>
-    <desc lang="sl">Aktuelne teme iz oblasti politike, društva i ekonomije, uz korisne servisne informacije. Pratite najnovije vesti iz zemlje i sveta.</desc>
-    <date>2026</date>
-    <category lang="sl">Lokalni</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/22/8dbb50cd-b362-4a56-bb2f-dc2691376551_xl.jpg" />
   </programme>
   <programme start="20261202121000 +0000" stop="20261202123000 +0000" channel="local.rtv2">
     <title lang="sl">Konyhácska</title>
@@ -2193,19 +2180,6 @@
     <category>Series</category>
     <category>Documentary</category>
   </programme>
-  <programme channel="FBIFiles.us@UK" start="20261202111700 +0000" stop="20261202121900 +0000">
-    <title>The FBI Files</title>
-    <episode-num system="onscreen">S01E04</episode-num>
-    <episode-num system="pluto">62d6ffc2677eae00138741ac</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>The day began like any other for Cheryl and Paul Chapman, until the silence of a peaceful Sunday morning was shattered with a phone call.</desc>
-    <icon src="https://images.pluto.tv/series/62d6ffc2677eae00138741a4/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">62d6ffc2677eae00138741a4</series-id>
-    <sub-title>Death in Alaska</sub-title>
-    <category>Series</category>
-    <category>Documentary</category>
-  </programme>
   <programme channel="FBIFiles.us@UK" start="20261202121900 +0000" stop="20261202131800 +0000">
     <title>The FBI Files</title>
     <episode-num system="onscreen">S06E89</episode-num>
@@ -2737,19 +2711,6 @@
     <date>00010101</date>
     <series-id system="pluto">62d6f42d75b9dc0013cb88b7</series-id>
     <sub-title>Room with a View</sub-title>
-    <category>Series</category>
-    <category>Documentary</category>
-  </programme>
-  <programme channel="ForensicFiles.us@SD" start="20261202115000 +0000" stop="20261202121600 +0000">
-    <title>Forensic Files</title>
-    <episode-num system="onscreen">S13E33</episode-num>
-    <episode-num system="pluto">62d6f58375b9dc0013cc06c0</episode-num>
-    <episode-num system="original-air-date">19700101000000 +0000</episode-num>
-    <desc>Even though their daughter had run away before, she had always come back. Her parents were sure this time would be no different, but they were wrong.</desc>
-    <icon src="https://images.pluto.tv/series/62d6f42d75b9dc0013cb88b7/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">62d6f42d75b9dc0013cb88b7</series-id>
-    <sub-title>Deadly Rebellion</sub-title>
     <category>Series</category>
     <category>Documentary</category>
   </programme>
@@ -3428,19 +3389,6 @@
     <category>Series</category>
     <category>Documentary</category>
   </programme>
-  <programme channel="OnTheCase.us@UK" start="20261202110818 +0000" stop="20261202120418 +0000">
-    <title>On the Case: No Exit</title>
-    <episode-num system="onscreen">S03E322</episode-num>
-    <episode-num system="pluto">620e34e7df454b0013555247</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>A young couple, out on the town in Washington D.C., is gunned down in a savage attack.  Investigators are at a loss.  Would it take another murder to solve the mystery?</desc>
-    <icon src="https://images.pluto.tv/series/620e3473df454b00135522bf/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">620e3473df454b00135522bf</series-id>
-    <sub-title>No Exit</sub-title>
-    <category>Drama</category>
-    <category>Series</category>
-  </programme>
   <programme channel="OnTheCase.us@UK" start="20261202120418 +0000" stop="20261202125318 +0000">
     <title>On the Case: A Killer in the Sun</title>
     <episode-num system="onscreen">S06E624</episode-num>
@@ -3636,20 +3584,6 @@
     <category>Drama</category>
     <category>Series</category>
   </programme>
-  <programme channel="PlutoTVAlienInvasion.de@GB" start="20261202112439 +0000" stop="20261202121711 +0000">
-    <title>UFO Hunters</title>
-    <episode-num system="onscreen">S02E17</episode-num>
-    <episode-num system="pluto">68c29f36d2b4de67e691f423</episode-num>
-    <episode-num system="original-air-date">20090408000000 +0000</episode-num>
-    <desc>On November 11th, 1987, the small town of Gulf Breeze, Florida is inundated with UFO sightings. More than 200 witnesses see strange, unexplained lights in the sky.</desc>
-    <icon src="https://images.pluto.tv/series/68c29f08d2b4de67e68ba74b/tile_1757585161553.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20090408</date>
-    <series-id system="pluto">68c29f08d2b4de67e68ba74b</series-id>
-    <sub-title>Underwater Alien Bases</sub-title>
-    <category>News &amp; Information</category>
-    <category>Series</category>
-    <category>Documentary</category>
-  </programme>
   <programme channel="PlutoTVAlienInvasion.de@GB" start="20261202121711 +0000" stop="20261202132912 +0000">
     <title>Alien Conspiracies - The Hidden Truth</title>
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
@@ -3747,19 +3681,6 @@
     <category>Movie</category>
     <category>Paranormal</category>
     <category>Documentary</category>
-  </programme>
-  <programme channel="PlutoTVAmericanTrueCrime.de@GB" start="20261202114920 +0000" stop="20261202121520 +0000">
-    <title>72 Hours: Burning Obsession</title>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <episode-num system="pluto">5c128e3f5bd20aa426d49533</episode-num>
-    <episode-num system="original-air-date">20091231000000 +0000</episode-num>
-    <desc>In 1988, a promiscuous 22-year old boy from the Sikh community has one affair too many and ends up losing his life. Diligent detective work and DNA help police nail the killer who believed he had gotten away with murder.</desc>
-    <icon src="https://images.pluto.tv/series/5c1289cdf5be1b994b46bd05/tile_1790723532350.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20091231</date>
-    <series-id system="pluto">5c1289cdf5be1b994b46bd05</series-id>
-    <sub-title>Burning Obsession</sub-title>
-    <category>Drama</category>
-    <category>Series</category>
   </programme>
   <programme channel="PlutoTVAmericanTrueCrime.de@GB" start="20261202121520 +0000" stop="20261202124120 +0000">
     <title>72 Hours: Head in a Bucket</title>
@@ -3968,20 +3889,6 @@
     <sub-title>A Hit With A Bullet</sub-title>
     <category>Drama</category>
     <category>Series</category>
-  </programme>
-  <programme channel="PlutoTVConspiracy.de@GB" start="20261202115956 +0000" stop="20261202122656 +0000">
-    <title>The Conspiracy Show With Richard Syrett</title>
-    <episode-num system="onscreen">S02E09</episode-num>
-    <episode-num system="pluto">5f3f63e15eea2a001afff604</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Richard witnesses a municipal employee in Toronto, Canada undergo a regression during which he re-experiences a previous life as a doctor in early 20 century England.</desc>
-    <icon src="https://images.pluto.tv/series/5f3f63c75eea2a001afff498/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">5f3f63c75eea2a001afff498</series-id>
-    <sub-title>Past Life Regression Pt. 2</sub-title>
-    <category>Series</category>
-    <category>Documentary</category>
-    <category>Paranormal</category>
   </programme>
   <programme channel="PlutoTVConspiracy.de@GB" start="20261202122656 +0000" stop="20261202132522 +0000">
     <title>Myth Hunters</title>
@@ -5394,20 +5301,6 @@
     <category>Series</category>
     <category>Documentary</category>
   </programme>
-  <programme channel="PlutoTVToughJobs.de@GB" start="20261202111655 +0000" stop="20261202120855 +0000">
-    <title>Timber Kings: The Getaway</title>
-    <episode-num system="onscreen">S02E20</episode-num>
-    <episode-num system="pluto">63f88560f9b2f60014e1e54b</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>As winter approaches, the rush to build two summer getaway homes is on. Peter leads his team in Alberta while Bryan Jr. and his guys head north to Alaska.</desc>
-    <icon src="https://images.pluto.tv/series/63f88534f9b2f60014e1c0dd/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">63f88534f9b2f60014e1c0dd</series-id>
-    <sub-title>The Getaway</sub-title>
-    <category>Family Viewing</category>
-    <category>Series</category>
-    <category>Reality</category>
-  </programme>
   <programme channel="PlutoTVToughJobs.de@GB" start="20261202120855 +0000" stop="20261202130055 +0000">
     <title>Timber Kings: Great Expectations</title>
     <episode-num system="onscreen">S02E21</episode-num>
@@ -5645,26 +5538,6 @@
     <category>Series</category>
     <category>Human Interest</category>
     <category>Reality</category>
-  </programme>
-  <programme channel="DangerTV.us@SD" start="20261202114700 +0000" stop="20261202121600 +0000">
-    <title lang="en">Wardens</title>
-    <desc lang="en">Chronicling the lives and work of conservation officers in America.</desc>
-    <credits>
-      <actor>James Herron</actor>
-    </credits>
-    <date>2010</date>
-    <category lang="en">Outdoors</category>
-    <category lang="en">Documentary</category>
-    <icon src="http://dtil.tmsimg.com/assets/p29369830_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />  <rating system="Australian Classification Board">
-      <value>M 15+</value>
-    </rating>
-    <rating system="USA Parental Rating">
-      <value>TVPG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>PG</value>
-    </rating>
   </programme>
   <programme channel="DangerTV.us@SD" start="20261202121600 +0000" stop="20261202124500 +0000">
     <title lang="en">Wardens</title>
@@ -9657,16 +9530,6 @@
     <date>2025</date>
     <category lang="en">Documentary</category>
     <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/64/71/39/07/24/20/38/79/01/10647139072420387901?resolution=360x245" />
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261202111900 +0000" stop="20261202120700 +0000" channel="LovePets.ca@US">
-    <title lang="en">Bondi Vet</title>
-    <desc lang="en">Visit Monarto Zoo in South Australia, where Kwatile, the first baby cheetah to be born there in eight years, is headed for a series of tests. Meanwhile, an unusual patient puts Chris on his heels, and a rescue kitten needs spinal surgery.</desc>
-    <category lang="en">Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/234840/image/334x188" />
-    <episode-num system="onscreen">S5 E5</episode-num>
     <rating system="AU">
       <value>PG</value>
     </rating>
