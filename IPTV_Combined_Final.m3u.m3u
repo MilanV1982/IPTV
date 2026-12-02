@@ -79,6 +79,8 @@ https://jmp2.uk/plu-600acaff5f2d6e000745effb.m3u8
 https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg01415-waterbearnetwor-waterbear-samsunguk/playlist.m3u8
 #EXTINF:-1 group-title="TV" radio="false" tvg-id="WildEarth.za@SD" tvg-logo="https://i.imgur.com/Vhv5gjN.png",WildEarth (1080p)
 https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
+#EXTINF:-1 group-title="TV" radio="false" tvg-name="Discovery Channel HD" tvg-id="DiscoveryChannel.me@HD",Discovery Channel HD
+http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
 #EXTINF:-1 group-title="Radio" radio="true" tvg-id="local.tdiradio" tvg-logo="https://raw.githubusercontent.com/MilanV1982/IPTV/main/logos/tdiradio.png",TDI Radio
 http://streaming.tdiradio.com:8000/tdiradio
 #EXTINF:-1 group-title="Radio" radio="true" tvg-id="local.radioasfm" tvg-logo="https://raw.githubusercontent.com/MilanV1982/IPTV/main/logos/radioasfm.png",Radio AS FM
