@@ -1,0 +1,83 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="N1 Srbija" group-title="Srbija",N1 Srbija
+https://best-str.umn.cdn.united.cloud/stream?stream=sp1400&sp=infon1&channel=n1srp&u=infon1&p=n1Sh4redSecre7iNf0&player=m3u8
+#EXTINF:-1 tvg-name="Nova S" group-title="Srbija",Nova S
+https://best-str.umn.cdn.united.cloud/stream?stream=hp7000&sp=novas&channel=novashd&u=novas&p=n0v43!23t001&player=m3u8
+#EXTINF:-1 group-title="Srbija",AXN Spin
+#EXTVLCOPT:http-referrer=https://cool-tv.net/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8
+#EXTINF:-1 group-title="Srbija",DM Sat
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+http://85.14.32.26:8800/udp/239.100.10.40:5000
+#EXTINF:-1 group-title="Srbija",Eurosport 1 Serbia
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+http://87.238.211.217:2209/stream/99/index.m3u8
+#EXTINF:-1 group-title="Srbija",IDJTV
+https://best-str.umn.cdn.united.cloud/stream?channel=idjhd&p=In$trum300na765ta&player=m3u8&sp=idjtv&stream=hp1400&u=idjtv
+#EXTINF:-1 group-title="Srbija",Informer TV
+#EXTVLCOPT:http-referrer=https://informer.rs/
+https://edge-rs-01.maksnet.tv/informertv-secure/web/playlist.m3u8
+#EXTINF:-1 group-title="Srbija",Kitchen TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+http://213.91.179.28:8000/play/a03n
+#EXTINF:-1 group-title="Srbija",Kurir TV
+https://static.am.mediaoutcast.com/storage/nQJnjJkO/nQJnjJkO/stream/O68x4o8g/720p/720p.m3u8
+#EXTINF:-1 group-title="Srbija",Novosadska TV
+https://live.novosadska.tv/hls/mystream.m3u8
+#EXTINF:-1 group-title="Srbija",Pannon TV
+https://stream.nmih.hu:4102/live.m3u8
+#EXTINF:-1 group-title="Srbija",Radio Hit FM TV
+https://peer2.tdiradio.com/static/streaming-playlists/hls/bab99862-ec1c-474f-9a02-4f8c8677d565/0.m3u8
+#EXTINF:-1 group-title="Srbija",Radio Karolina TV
+https://peer2.tdiradio.com/static/streaming-playlists/hls/4207de1d-52e8-4591-ad9e-218069b864d1/0.m3u8
+#EXTINF:-1 group-title="Srbija",Radio Lola TV
+https://peer2.tdiradio.com/static/streaming-playlists/hls/7c3ea8d3-49dc-4e1b-8b1e-dc6fab71f5cf/0.m3u8
+#EXTINF:-1 group-title="Srbija",RTG int.
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+http://213.91.179.28:8000/play/a0bw
+#EXTINF:-1 group-title="Srbija",RTS 1
+https://webtvstream.bhtelecom.ba/rts1.m3u8
+#EXTINF:-1 group-title="Srbija",RTS 2
+https://webtvstream.bhtelecom.ba/rts2.m3u8
+#EXTINF:-1 group-title="Srbija",RTS Svet
+https://webtvstream.bhtelecom.ba/rts_svet.m3u8
+#EXTINF:-1 group-title="Srbija",RTV 1
+http://212.200.230.50:1935/RTV/rtv1/playlist.m3u8
+#EXTINF:-1 group-title="Srbija",RTV 2
+http://212.200.230.50:1935/RTV/rtv2/playlist.m3u8
+#EXTINF:-1 group-title="Srbija",RTV Bap
+https://53be5ef2d13aa.streamlock.net/rtvbap/uzivo/playlist.m3u8
+#EXTINF:-1 group-title="Srbija",RTV Novi Pazar
+https://tv.rtvnp.rs/stream.m3u8
+#EXTINF:-1 group-title="Srbija",Sandzak TV
+https://streaming.iptv.nextfiber.rs/nxt004/master.m3u8
+#EXTINF:-1 group-title="Srbija",Sci Fi
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://webtvstream.bhtelecom.ba/sci-fi.m3u8
+#EXTINF:-1 group-title="Srbija",SOS Kanal Plus
+https://53be5ef2d13aa.streamlock.net/soskanalplus/soskanalplus.stream/playlist.m3u8
+#EXTINF:-1 group-title="Srbija",Super TV Smederevo
+https://183.giatvcdn.com/ssh101/ssh101/televizijasuper/playlist.m3u8
+#EXTINF:-1 group-title="Srbija",TDI Radio TV
+https://peer2.tdiradio.com/static/streaming-playlists/hls/8f5d84ce-e8ac-4109-9975-9665f5605557/master.m3u8
+#EXTINF:-1 group-title="Srbija",TV Arta
+https://gjirafa-video-live.gjirafa.net/gjvideo-live/mps-vgx-u9p-qv1/index.m3u8
+#EXTINF:-1 group-title="Srbija",TV AS
+https://stream.toobimedia.org/public/assabac.m3u8
+#EXTINF:-1 group-title="Srbija",TV Duga+
+http://135.125.238.20:8080/memfs/6c06b323-a7db-443a-a75f-b745da6ca308.m3u8
+#EXTINF:-1 group-title="Srbija",TV Hram
+https://vod1.laki.eu/live/hram/index.m3u8
+#EXTINF:-1 group-title="Srbija",TV Jefimija
+https://live.jefimija.eu/hls/stream.m3u8
+#EXTINF:-1 group-title="Srbija",TV Kragujevac
+https://edge-rs-03.maksnet.tv/rtvkg/uzivo/playlist.m3u8
+#EXTINF:-1 group-title="Srbija",TV Panon
+https://stream2.nmih.hu:4102/live.m3u8
+#EXTINF:-1 group-title="Srbija",TV Pi Kanal
+https://stream.pikanal.rs/pikanal/pgm.m3u8
+#EXTINF:-1 group-title="Srbija",TV Pirot
+https://edge-rs-01.maksnet.tv/tvpirot/uzivo/playlist.m3u8
+#EXTINF:-1 group-title="Srbija",ZICO TV
+https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8
