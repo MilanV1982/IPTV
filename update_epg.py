@@ -10,17 +10,7 @@ def get(url):
     with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0'}),timeout=45) as r: data=r.read()
     return gzip.decompress(data) if data.startswith(b'\x1f\x8b') else data
 
-def ensure_n1_logo():
-    path=P/'logos'/'n1.png'
-    if path.exists() and path.read_bytes().startswith(b'\x89PNG\r\n\x1a\n'): return
-    data=get('https://www.lyngsat.com/logo/tv/nn/n1_rs.png')
-    if not data.startswith(b'\x89PNG\r\n\x1a\n'): raise ValueError('N1 source is not PNG')
-    path.parent.mkdir(exist_ok=True)
-    path.write_bytes(data)
-
 def main():
-    try: ensure_n1_logo()
-    except Exception as e: print('N1 logo download failed:',e)
 
     targets={}; lines=(P/'IPTV_Combined_Final.m3u.m3u').read_text().splitlines()
     aliases={'N1 Srbija':['N1 Serbia','N1 Srbija','N1 RS','N1'], 'RTV 1':['RTV 1','RTV1','RTV 1 Vojvodina','RTV 1 HD'], 'RTV 2':['RTV 2','RTV2','RTV 2 Vojvodina','RTV 2 HD']}
