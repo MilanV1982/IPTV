@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="N1 Srbija" group-title="Srbija",N1 Srbija
-https://best-str.umn.cdn.united.cloud/stream?stream=sp1400&sp=infon1&channel=n1srp&u=infon1&p=n1Sh4redSecre7iNf0&player=m3u8
+https://best-str.umn.cdn.united.cloud/stream?stream=sp1400&sp=n1info&channel=n1srp&u=n1info&p=n1Sh4redSecre7iNf0&player=m3u8
 #EXTINF:-1 tvg-name="Nova S" group-title="Srbija",Nova S
 https://best-str.umn.cdn.united.cloud/stream?stream=hp7000&sp=novas&channel=novashd&u=novas&p=n0v43!23t001&player=m3u8
 #EXTINF:-1 group-title="Srbija",AXN Spin
