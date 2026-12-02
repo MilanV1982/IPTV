@@ -3752,19 +3752,6 @@
     <category>Documentary</category>
     <category>Series</category>
   </programme>
-  <programme channel="OnTheCase.us@UK" start="20261202120418 +0000" stop="20261202125318 +0000">
-    <title>On the Case: A Killer in the Sun</title>
-    <episode-num system="onscreen">S06E624</episode-num>
-    <episode-num system="pluto">620e3509df454b00135561b5</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>When Kenny Baker returns home, the backdoor is ajar and his wife, Kathy, and two-year-old son, Ryan, are nowhere to be found.</desc>
-    <icon src="https://images.pluto.tv/series/620e3473df454b00135522bf/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">620e3473df454b00135522bf</series-id>
-    <sub-title>A Killer in the Sun</sub-title>
-    <category>Series</category>
-    <category>Drama</category>
-  </programme>
   <programme channel="OnTheCase.us@UK" start="20261202125318 +0000" stop="20261202134918 +0000">
     <title>On the Case: In Broad Daylight</title>
     <episode-num system="onscreen">S03E301</episode-num>
