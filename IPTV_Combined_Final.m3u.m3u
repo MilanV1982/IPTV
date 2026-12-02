@@ -89,15 +89,15 @@ http://stream.playradio.rs:8001/play.aac
 https://stream.radios.rs:9002/;%2A.mp3
 #EXTINF:-1 group-title="Radio" radio="true" tvg-id="local.radiokarolina" tvg-logo="https://raw.githubusercontent.com/MilanV1982/IPTV/main/logos/radiokarolina.png",Radio Karolina
 https://streaming.karolina.rs/karolina.mp3
-#EXTINF:-1 group-title="Radio SA" radio="true" tvg-name="HOT 102.7 FM" tvg-id="local.hot1027fm",HOT 102.7 FM
+#EXTINF:-1 group-title="Radio SA" radio="true" tvg-name="HOT 102.7 FM" tvg-id="local.hot1027fm" tvg-logo="https://cdn.iono.fm/files/p555/logo_555_20250908_201951_750.jpeg",HOT 102.7 FM
 https://edge.iono.fm/xice/57_high.aac
-#EXTINF:-1 group-title="Radio SA" radio="true" tvg-name="HOT Rock" tvg-id="local.hotrock",HOT Rock
+#EXTINF:-1 group-title="Radio SA" radio="true" tvg-name="HOT Rock" tvg-id="local.hotrock" tvg-logo="https://cdn.iono.fm/files/p3676/logo_303_20250905_152712_750.jpeg",HOT Rock
 https://edge.iono.fm/xice/303_high.aac
-#EXTINF:-1 group-title="Radio SA" radio="true" tvg-name="HOT Easy" tvg-id="local.hoteasy",HOT Easy
+#EXTINF:-1 group-title="Radio SA" radio="true" tvg-name="HOT Easy" tvg-id="local.hoteasy" tvg-logo="https://cdn.iono.fm/files/p3677/logo_304_20250905_152707_750.jpeg",HOT Easy
 https://edge.iono.fm/xice/304_high.aac
-#EXTINF:-1 group-title="Radio SA" radio="true" tvg-name="HOT Treffers" tvg-id="local.hottreffers",HOT Treffers
+#EXTINF:-1 group-title="Radio SA" radio="true" tvg-name="HOT Treffers" tvg-id="local.hottreffers" tvg-logo="https://cdn.iono.fm/files/p3678/logo_305_20250905_141408_750.jpeg",HOT Treffers
 https://edge.iono.fm/xice/305_high.aac
-#EXTINF:-1 group-title="Radio SA" radio="true" tvg-name="HOT Club" tvg-id="local.hotclub",HOT Club
+#EXTINF:-1 group-title="Radio SA" radio="true" tvg-name="HOT Club" tvg-id="local.hotclub" tvg-logo="https://cdn.iono.fm/files/p3679/logo_306_20250905_141359_750.jpeg",HOT Club
 https://edge.iono.fm/xice/306_high.aac
-#EXTINF:-1 group-title="Radio SA" radio="true" tvg-name="HOT Gold" tvg-id="local.hotgold",HOT Gold
+#EXTINF:-1 group-title="Radio SA" radio="true" tvg-name="HOT Gold" tvg-id="local.hotgold" tvg-logo="https://cdn.iono.fm/files/p4236/logo_4236_20251121_152927_750.jpeg",HOT Gold
 https://edge.iono.fm/xice/402_high.aac
