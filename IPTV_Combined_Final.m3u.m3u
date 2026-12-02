@@ -79,11 +79,11 @@ https://jmp2.uk/plu-600acaff5f2d6e000745effb.m3u8
 https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg01415-waterbearnetwor-waterbear-samsunguk/playlist.m3u8
 #EXTINF:-1 group-title="TV" radio="false" tvg-id="WildEarth.za@SD" tvg-logo="https://i.imgur.com/Vhv5gjN.png",WildEarth (1080p)
 https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
-#EXTINF:-1 group-title="TV" radio="false" tvg-name="Discovery Channel HD" tvg-id="DiscoveryChannel.me@HD",Discovery Channel HD
+#EXTINF:-1 group-title="TV" radio="false" tvg-name="Discovery Channel HD" tvg-id="DiscoveryChannel.me@HD" tvg-logo="https://epg.serbianforum.org/logo_znaci_2/Discovery%20Channel.png",Discovery Channel HD
 http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
-#EXTINF:-1 group-title="TV" radio="false" tvg-name="National Geographic" tvg-id="NationalGeographic.us@East",National Geographic
+#EXTINF:-1 group-title="TV" radio="false" tvg-name="National Geographic" tvg-id="NationalGeographic.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",National Geographic
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8
-#EXTINF:-1 group-title="TV" radio="false" tvg-name="Nat Geo Wild" tvg-id="NatGeoWild.us@East",Nat Geo Wild
+#EXTINF:-1 group-title="TV" radio="false" tvg-name="Nat Geo Wild" tvg-id="NatGeoWild.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",Nat Geo Wild
 https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8
 #EXTINF:-1 group-title="Radio" radio="true" tvg-id="local.tdiradio" tvg-logo="https://raw.githubusercontent.com/MilanV1982/IPTV/main/logos/tdiradio.png",TDI Radio
 http://streaming.tdiradio.com:8000/tdiradio
