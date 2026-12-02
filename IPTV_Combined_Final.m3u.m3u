@@ -1,11 +1,11 @@
-#EXTM3U
-#EXTINF:-1 group-title="TV" radio="false" tvg-name="N1 Srbija",N1 Srbija
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/MilanV1982/IPTV/main/epg.xml"
+#EXTINF:-1 group-title="TV" radio="false" tvg-name="N1 Srbija" tvg-id="local.n1srbija",N1 Srbija
 https://best-str.umn.cdn.united.cloud/stream?stream=sp1400&sp=n1info&channel=n1srp&u=n1info&p=n1Sh4redSecre7iNf0&player=m3u8
-#EXTINF:-1 group-title="TV" radio="false",Radio Karolina TV
+#EXTINF:-1 group-title="TV" radio="false" tvg-id="local.radiokarolinatv",Radio Karolina TV
 https://peer2.tdiradio.com/static/streaming-playlists/hls/4207de1d-52e8-4591-ad9e-218069b864d1/0.m3u8
-#EXTINF:-1 group-title="TV" radio="false",RTV 1
+#EXTINF:-1 group-title="TV" radio="false" tvg-id="local.rtv1",RTV 1
 http://212.200.230.50:1935/RTV/rtv1/playlist.m3u8
-#EXTINF:-1 group-title="TV" radio="false",RTV 2
+#EXTINF:-1 group-title="TV" radio="false" tvg-id="local.rtv2",RTV 2
 http://212.200.230.50:1935/RTV/rtv2/playlist.m3u8
 #EXTINF:-1 group-title="TV" radio="false" tvg-id="AnimalPlanet.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",Animal Planet (United States) (720p)
 http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
@@ -79,13 +79,13 @@ https://jmp2.uk/plu-600acaff5f2d6e000745effb.m3u8
 https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg01415-waterbearnetwor-waterbear-samsunguk/playlist.m3u8
 #EXTINF:-1 group-title="TV" radio="false" tvg-id="WildEarth.za@SD" tvg-logo="https://i.imgur.com/Vhv5gjN.png",WildEarth (1080p)
 https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
-#EXTINF:-1 group-title="Radio" radio="true",TDI Radio
+#EXTINF:-1 group-title="Radio" radio="true" tvg-id="local.tdiradio" tvg-logo="https://raw.githubusercontent.com/MilanV1982/IPTV/main/logos/tdiradio.png",TDI Radio
 http://streaming.tdiradio.com:8000/tdiradio
-#EXTINF:-1 group-title="Radio" radio="true",Radio AS FM
+#EXTINF:-1 group-title="Radio" radio="true" tvg-id="local.radioasfm" tvg-logo="https://raw.githubusercontent.com/MilanV1982/IPTV/main/logos/radioasfm.png",Radio AS FM
 https://asfmonair-masterasfm.radioca.st/stream
-#EXTINF:-1 group-title="Radio" radio="true",Play Radio
+#EXTINF:-1 group-title="Radio" radio="true" tvg-id="local.playradio" tvg-logo="https://raw.githubusercontent.com/MilanV1982/IPTV/main/logos/playradio.png",Play Radio
 http://stream.playradio.rs:8001/play.aac
-#EXTINF:-1 group-title="Radio" radio="true",Radio S2
+#EXTINF:-1 group-title="Radio" radio="true" tvg-id="local.radios2" tvg-logo="https://raw.githubusercontent.com/MilanV1982/IPTV/main/logos/radios2.png",Radio S2
 https://stream.radios.rs:9002/;%2A.mp3
-#EXTINF:-1 group-title="Radio" radio="true",Radio Karolina
+#EXTINF:-1 group-title="Radio" radio="true" tvg-id="local.radiokarolina" tvg-logo="https://raw.githubusercontent.com/MilanV1982/IPTV/main/logos/radiokarolina.png",Radio Karolina
 https://streaming.karolina.rs/karolina.mp3
