@@ -15,7 +15,7 @@
     <icon src="https://mediasb2c.mts.rs/medias/RTV2-300x169-iris.png?context=bWFzdGVyfGNoYW5uZWxzfDExNTQzfGltYWdlL3BuZ3xhR0kxTDJnNVl5ODJPVFkzTXpjMU16YzNNakEyTWk5U1ZGWXlYek13TUhneE5qa2dhWEpwY3k1d2JtY3w3ODIwN2IwMDcwNzUwNGZhYmMxNjI5ZWUxNmExZmZhNDJkMGQ5MTEyMDdlMzM1OGQ3YWYzNjdjZmZhMzg1ZDUx" />
     <url>http://www.epg.sbb.rs</url>
   </channel>
-  <channel id="local.n1srbija"><display-name>N1.rs</display-name><icon src="https://images-web.ug-be.cdn.united.cloud/2020/05/28/12/46/08/n1hd_logo_16_9_light_480x270_c4b992f9_f8e1_4755_815c_329a1e28651a.png" /></channel>
+  <channel id="local.n1srbija"><display-name>N1.rs</display-name><icon src="https://raw.githubusercontent.com/MilanV1982/IPTV/main/logos/n1.png" /></channel>
 <channel id="CourtTV.us@SD">
     <display-name>Court TV</display-name>
     <icon src="https://i.imgur.com/jOKA735.png" /></channel>
@@ -1640,18 +1640,6 @@
     <category>Series</category>
     <category>News &amp; Information</category>
   </programme>
-  <programme channel="Crime360.us@SD" start="20261202115200 +0000" stop="20261202124500 +0000">
-    <title>City Confidential</title>
-    <live />
-    <episode-num system="original-air-date">20261202115200 +0000</episode-num>
-    <desc>Just days after presiding over an elderly couple's funeral, a pastor is accused of their murders.</desc>
-    <icon src="https://images.pluto.tv/series/6ae49f85e92f473633dc4b68/tile_1793367946020.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">6ae49f85e92f473633dc4b68</series-id>
-    <sub-title>Sebring: Social Insecurity</sub-title>
-    <category>Series</category>
-    <category>Drama</category>
-  </programme>
   <programme channel="Crime360.us@SD" start="20261202124500 +0000" stop="20261202133800 +0000">
     <title>City Confidential</title>
     <live />
@@ -1865,18 +1853,6 @@
     <date>19700101</date>
     <series-id system="pluto">6ae49f86e92f473633dc4c7d</series-id>
     <sub-title>The Baiting Game</sub-title>
-    <category>Series</category>
-    <category>Drama</category>
-  </programme>
-  <programme channel="Crime360.us@SD" start="20261202115200 +0000" stop="20261202124500 +0000">
-    <title>City Confidential</title>
-    <live />
-    <episode-num system="original-air-date">20261202115200 +0000</episode-num>
-    <desc>Just days after presiding over an elderly couple's funeral, a pastor is accused of their murders.</desc>
-    <icon src="https://images.pluto.tv/series/6ae49f85e92f473633dc4b68/tile_1793367946020.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">6ae49f85e92f473633dc4b68</series-id>
-    <sub-title>Sebring: Social Insecurity</sub-title>
     <category>Series</category>
     <category>Drama</category>
   </programme>
@@ -4858,19 +4834,6 @@
     <category>Movie</category>
     <category>Paranormal</category>
   </programme>
-  <programme channel="PlutoTVFood.de@GB" start="20261202120247 +0000" stop="20261202124847 +0000">
-    <title>Anthony Bourdain Parts Unknown</title>
-    <episode-num system="onscreen">S01E06</episode-num>
-    <episode-num system="pluto">5f6b793a5fe4c000132c75e1</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Tony explores what Burroughs called "Interzone," where artists sought escape from Western moral prohibitions and the possibilities of great empty spaces. But what is it like now?</desc>
-    <icon src="https://images.pluto.tv/series/5f6b79365fe4c000132c758e/tile_1784574361687.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">5f6b79365fe4c000132c758e</series-id>
-    <sub-title>Tangier</sub-title>
-    <category>Series</category>
-    <category>Food &amp; Cooking</category>
-  </programme>
   <programme channel="PlutoTVFood.de@GB" start="20261202124847 +0000" stop="20261202133547 +0000">
     <title>Anthony Bourdain Parts Unknown</title>
     <episode-num system="onscreen">S04E08</episode-num>
@@ -6991,26 +6954,6 @@ the sun's glare often only visible at sunrise or sunset.</desc>
     <category>Reality</category>
     <category>Series</category>
     <category>Human Interest</category>
-  </programme>
-  <programme channel="DangerTV.us@SD" start="20261202121600 +0000" stop="20261202124500 +0000">
-    <title lang="en">Wardens</title>
-    <desc lang="en">Chronicling the lives and work of conservation officers in America.</desc>
-    <credits>
-      <actor>James Herron</actor>
-    </credits>
-    <date>2010</date>
-    <category lang="en">Outdoors</category>
-    <category lang="en">Documentary</category>
-    <icon src="http://dtil.tmsimg.com/assets/p29369830_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />  <rating system="Australian Classification Board">
-      <value>M 15+</value>
-    </rating>
-    <rating system="USA Parental Rating">
-      <value>TVPG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>PG</value>
-    </rating>
   </programme>
   <programme channel="DangerTV.us@SD" start="20261202124500 +0000" stop="20261202131500 +0000">
     <title lang="en">Wardens</title>
