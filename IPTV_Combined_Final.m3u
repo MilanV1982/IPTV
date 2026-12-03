@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://raw.githubusercontent.com/MilanV1982/IPTV/main/epg.xml,https://github.com/matthuisman/i.mjh.nz/raw/master/Roku/all.xml.gz"
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/MilanV1982/IPTV/main/epg.xml,https://github.com/matthuisman/i.mjh.nz/raw/master/Roku/all.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/all.xml.gz"
 #EXTINF:-1 group-title="TV" radio="false" tvg-name="N1 Srbija" tvg-id="local.n1srbija" tvg-logo="https://raw.githubusercontent.com/MilanV1982/IPTV/main/logos/n1_srbija_verified.png",N1 Srbija
 https://best-str.umn.cdn.united.cloud/stream?stream=sp1400&sp=n1info&channel=n1srp&u=n1info&p=n1Sh4redSecre7iNf0&player=m3u8
 #EXTINF:-1 group-title="TV" radio="false" tvg-id="local.radiokarolinatv",Radio Karolina TV
@@ -110,6 +110,12 @@ https://jmp2.uk/rok-69791edb54d953268aa8933e2cb29a32.m3u8
 #EXTINF:-1 tvg-id="4d62b7d4fc91fbc2b528eb10857d7ab8" tvg-name="Space Live" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/4d62b7d4fc91fbc2b528eb10857d7ab8/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1787161821038_space_live_logo_hud.png" group-title="TV" radio="false",Space Live
 https://jmp2.uk/rok-4d62b7d4fc91fbc2b528eb10857d7ab8.m3u8
 
+#EXTINF:-1 channel-id="USBA3400003IP-us" tvg-id="USBA3400003IP" tvg-name="Love Nature 4K" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3400003IP_20260421T142045SQUARE.png" group-title="TV" radio="false",Love Nature 4K
+https://jmp2.uk/stvp-USBA3400003IP
+#EXTINF:-1 channel-id="GBBB5000002PL-gb" tvg-id="GBBB5000002PL" tvg-name="Wild Planet" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBB5000002PL_20261026T042440SQUARE.png" group-title="TV" radio="false",Wild Planet
+https://jmp2.uk/stvp-GBBB5000002PL
+#EXTINF:-1 channel-id="USBD35000428O-us" tvg-id="USBD35000428O" tvg-name="History 365" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD35000428O_20260915T035209SQUARE.png" group-title="TV" radio="false",History 365
+https://jmp2.uk/stvp-USBD35000428O
 #EXTINF:-1 group-title="Radio" radio="true" tvg-id="local.tdiradio" tvg-logo="https://raw.githubusercontent.com/MilanV1982/IPTV/main/logos/tdiradio.png",TDI Radio
 http://streaming.tdiradio.com:8000/tdiradio
 #EXTINF:-1 group-title="Radio" radio="true" tvg-id="local.radioasfm" tvg-logo="https://raw.githubusercontent.com/MilanV1982/IPTV/main/logos/radioasfm.png",Radio AS FM
