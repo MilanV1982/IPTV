@@ -138,3 +138,5 @@ https://edge.iono.fm/xice/305_high.aac
 https://edge.iono.fm/xice/306_high.aac
 #EXTINF:-1 group-title="Radio" radio="true" tvg-name="HOT Gold" tvg-id="local.hotgold" tvg-logo="https://cdn.iono.fm/files/p4236/logo_4236_20251121_152927_750.jpeg",HOT Gold
 https://edge.iono.fm/xice/402_high.aac
+#EXTINF:-1 tvg-id="NatGeoWild.us@East" group-title="TV" radio="false",Nat Geo Wild HD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8
